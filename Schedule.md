@@ -9,4 +9,5 @@ Video | Topic | Record Date | Edit Date | Upload Date
 ###Series 2
 Video | Topic | Record Date | Edit Date | Upload Date
 --- | --- | --- | --- | ---
-`Episode 1` | *Adding Spline functionality* | n/a | n/a | n/a
+`Episode 1` | *Storage / Inventory System* | 23rd Nov 2016 | 24th Nov 2016 | 26th Nov 2016
+`Episode 2` | *Factory Gameplay* | 1st Dec 2016 | 1st Dec 2016 | 3rd Dec 2016
